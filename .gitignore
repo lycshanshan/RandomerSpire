@@ -1,0 +1,10 @@
+.godot/
+bin/
+obj/
+artifacts/
+local.props
+.sts2-mod-builder.json
+checks/output/
+~$*.xlsx
+
+checks/

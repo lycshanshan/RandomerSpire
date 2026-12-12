@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "name": "回转",
+    "type": "通用",
+    "weight": 65,
+    "description": "抽牌；获得能量"
+  },
+  {
+    "id": 2,
+    "name": "削弱",
+    "type": "通用",
+    "weight": 55,
+    "description": "给予易伤；给予虚弱；使目标失去力量；施加其他负面效果"
+  },
+  {
+    "id": 3,
+    "name": "输出",
+    "type": "通用",
+    "weight": 35,
+    "description": "攻击类卡牌"
+  },
+  {
+    "id": 4,
+    "name": "格挡",
+    "type": "通用",
+    "weight": 45,
+    "description": "格挡类卡牌"
+  },
+  {
+    "id": 5,
+    "name": "燃血",
+    "type": "铁甲战士",
+    "weight": 75,
+    "description": "失去生命"
+  },
+  {
+    "id": 6,
+    "name": "力量",
+    "type": "铁甲战士",
+    "weight": 90,
+    "description": "获得力量；与自身力量层数相关效果"
+  },
+  {
+    "id": 7,
+    "name": "易伤",
+    "type": "铁甲战士",
+    "weight": 80,
+    "description": "给予易伤；与目标易伤层数相关的效果"
+  },
+  {
+    "id": 8,
+    "name": "防御",
+    "type": "铁甲战士",
+    "weight": 55,
+    "description": "获得格挡，以及根据格挡强化效果的牌"
+  },
+  {
+    "id": 9,
+    "name": "烧牌",
+    "type": "铁甲战士",
+    "weight": 60,
+    "description": "消耗卡牌"
+  },
+  {
+    "id": 10,
+    "name": "奇巧",
+    "type": "静默猎手",
+    "weight": 80,
+    "description": "带有奇巧标签的卡牌"
+  },
+  {
+    "id": 11,
+    "name": "中毒",
+    "type": "静默猎手",
+    "weight": 70,
+    "description": "给予中毒；与中毒层数或中毒触发效果相关"
+  },
+  {
+    "id": 12,
+    "name": "小刀",
+    "type": "静默猎手",
+    "weight": 70,
+    "description": "与获得小刀或增强小刀相关的效果"
+  },
+  {
+    "id": 13,
+    "name": "星辉",
+    "type": "储君",
+    "weight": 45,
+    "description": "获得星辉；消耗星辉"
+  },
+  {
+    "id": 14,
+    "name": "无色",
+    "type": "储君",
+    "weight": 85,
+    "description": "生成无色牌；无色牌相关"
+  },
+  {
+    "id": 15,
+    "name": "铸剑",
+    "type": "储君",
+    "weight": 70,
+    "description": "铸造；与君王之剑相关效果的卡牌"
+  },
+  {
+    "id": 16,
+    "name": "虚无",
+    "type": "亡灵契约师",
+    "weight": 65,
+    "description": "带有虚无标签的卡牌"
+  },
+  {
+    "id": 17,
+    "name": "灵魂",
+    "type": "亡灵契约师",
+    "weight": 80,
+    "description": "生成或获得【灵魂】这张卡的卡牌"
+  },
+  {
+    "id": 18,
+    "name": "召唤",
+    "type": "亡灵契约师",
+    "weight": 55,
+    "description": "与奥斯提相关的卡牌；召唤的卡牌"
+  },
+  {
+    "id": 19,
+    "name": "灾厄",
+    "type": "亡灵契约师",
+    "weight": 70,
+    "description": "给予灾厄；与灾厄相关的触发效果"
+  },
+  {
+    "id": 20,
+    "name": "状态",
+    "type": "故障机器人",
+    "weight": 80,
+    "description": "生成【状态牌】；消耗【状态牌】；将【状态牌】变化"
+  },
+  {
+    "id": 21,
+    "name": "充能球",
+    "type": "故障机器人",
+    "weight": 45,
+    "description": "生成充能球；激发充能球；获得充能球栏位；集中"
+  },
+  {
+    "id": 22,
+    "name": "爪击",
+    "type": "故障机器人",
+    "weight": 95,
+    "description": "【爪击】以及增强爪击的卡牌"
+  },
+  {
+    "id": 23,
+    "name": "弓箭",
+    "type": "愚者",
+    "weight": 45,
+    "description": "扎穿；松脱；瞄准；箭矢以及相关的其他效果"
+  },
+  {
+    "id": 24,
+    "name": "悲喜",
+    "type": "愚者",
+    "weight": 70,
+    "description": "悲伤和喜悦相关效果的卡牌"
+  },
+  {
+    "id": 25,
+    "name": "旋律",
+    "type": "愚者",
+    "weight": 50,
+    "description": "哇；啾；叽三种旋律，以及与之相关的效果"
+  }
+]

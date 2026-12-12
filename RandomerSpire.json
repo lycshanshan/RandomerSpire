@@ -1,0 +1,14 @@
+{
+  "id": "RandomerSpire",
+  "name": "RandomerSpire",
+  "author": "lycsh",
+  "description": "根据当前牌组和卡牌标签，提高契合构筑的新牌出现概率。支持单人对局，提供五档强度和自定义标签数据。",
+  "version": "0.1.0",
+  "min_game_version": "0.115.0",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "dependencies": [
+    { "id": "STS2-RitsuLib", "min_version": "0.6.19" }
+  ]
+}

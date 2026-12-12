@@ -1,0 +1,35 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <Import Project="local.props" Condition="Exists('local.props')" />
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>13.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Version>0.1.0</Version>
+    <Sts2DataDir>$(Sts2Dir)/data_sts2_windows_x86_64</Sts2DataDir>
+    <RitsuLibReferenceTarget>0.114.0</RitsuLibReferenceTarget>
+    <PackageDir>$(MSBuildProjectDirectory)/artifacts/RandomerSpire</PackageDir>
+    <PackageDir Condition="'$(Configuration)' == 'Debug'">$(MSBuildProjectDirectory)/checks/output/RandomerSpire</PackageDir>
+  </PropertyGroup>
+  <Import Project="$(RitsuLibDir)/RitsuLib.References.props" Condition="Exists('$(RitsuLibDir)/RitsuLib.References.props')" />
+  <ItemGroup>
+    <Compile Remove="checks/**" />
+    <InternalsVisibleTo Include="RuntimeChecks" Condition="'$(Configuration)' == 'Debug'" />
+    <Reference Include="sts2" HintPath="$(Sts2DataDir)/sts2.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(Sts2DataDir)/0Harmony.dll" Private="false" />
+    <Reference Include="Steamworks.NET" HintPath="$(Sts2DataDir)/Steamworks.NET.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="CheckReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(Sts2DataDir)/sts2.dll')" Text="请在 local.props 指定游戏目录 Sts2Dir。" />
+    <Error Condition="!Exists('$(RitsuLibDir)/RitsuLib.References.props')" Text="请在 local.props 指定 RitsuLib 运行包目录 RitsuLibDir。" />
+  </Target>
+  <Target Name="PackageMod" AfterTargets="Build">
+    <MakeDir Directories="$(PackageDir)/data" />
+    <Copy SourceFiles="$(TargetPath);RandomerSpire.json;README.md" DestinationFolder="$(PackageDir)" />
+    <Copy SourceFiles="docs/ignore.md" DestinationFolder="$(PackageDir)/docs" />
+    <!-- 游戏会把所有小写 .json 文件作为模组清单扫描。 -->
+    <Copy SourceFiles="card_data/tags.json;card_data/card-tags.json"
+          DestinationFiles="$(PackageDir)/data/tags.JSON;$(PackageDir)/data/card-tags.JSON" />
+  </Target>
+</Project>

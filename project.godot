@@ -1,0 +1,10 @@
+config_version=5
+
+[application]
+config/name="RandomerSpire"
+
+[dotnet]
+project/assembly_name="RandomerSpire"
+
+[rendering]
+renderer/rendering_method="mobile"
